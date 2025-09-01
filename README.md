@@ -17,8 +17,8 @@ PyQt5
 numpy
 librosa
 tensorflow
-pyaudio (запись, опционально)
-openai-whisper (опционально)
+pyaudio 
+openai-whisper 
 ffmpeg (для whisper)
 
 _____________________________________________________________________________________________
@@ -42,6 +42,6 @@ PyQt5
 numpy
 librosa
 tensorflow
-pyaudio (optional, recording)
-openai-whisper (optional)
+pyaudio 
+openai-whisper 
 ffmpeg (for whisper)
